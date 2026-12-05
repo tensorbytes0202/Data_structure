@@ -12,6 +12,7 @@ public:
     
     int sumRange(int left, int right) {
         if(left ==0 ){
+            //edge case
             return runningsum[right];
         }
         return runningsum[right]  - runningsum[left-1];
