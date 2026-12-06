@@ -380,4 +380,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0986-interval-list-intersections](https://github.com/tensorbytes0202/Data_structure/tree/master/0986-interval-list-intersections) |
+## Database
+|  |
+| ------- |
+| [0620-not-boring-movies](https://github.com/tensorbytes0202/Data_structure/tree/master/0620-not-boring-movies) |
 <!---LeetCode Topics End-->
