@@ -172,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0438-find-all-anagrams-in-a-string](https://github.com/tensorbytes0202/Data_structure/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/tensorbytes0202/Data_structure/tree/master/0567-permutation-in-string) |
 | [0771-jewels-and-stones](https://github.com/tensorbytes0202/Data_structure/tree/master/0771-jewels-and-stones) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/tensorbytes0202/Data_structure/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/tensorbytes0202/Data_structure/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/tensorbytes0202/Data_structure/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 ## Queue
@@ -298,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/tensorbytes0202/Data_structure/tree/master/0020-valid-parentheses) |
 | [0234-palindrome-linked-list](https://github.com/tensorbytes0202/Data_structure/tree/master/0234-palindrome-linked-list) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/tensorbytes0202/Data_structure/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Bracket Sequences
 |  |
 | ------- |
