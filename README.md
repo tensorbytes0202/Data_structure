@@ -389,5 +389,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0584-find-customer-referee](https://github.com/tensorbytes0202/Data_structure/tree/master/0584-find-customer-referee) |
 | [0595-big-countries](https://github.com/tensorbytes0202/Data_structure/tree/master/0595-big-countries) |
 | [0620-not-boring-movies](https://github.com/tensorbytes0202/Data_structure/tree/master/0620-not-boring-movies) |
+| [1251-average-selling-price](https://github.com/tensorbytes0202/Data_structure/tree/master/1251-average-selling-price) |
 | [1683-invalid-tweets](https://github.com/tensorbytes0202/Data_structure/tree/master/1683-invalid-tweets) |
 <!---LeetCode Topics End-->
