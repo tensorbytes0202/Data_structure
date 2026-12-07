@@ -4,25 +4,28 @@ public:
         int n = s.size();
         stack<char> st;
         for(int i =0;i<n;i++){
-         char ch = s[i];
-         if(ch=='('||ch =='{'||ch=='['){
-            st.push(ch);
-         }else{
-            if(st.size()==0){
+            if(s[i] == '(' || s[i] == '{' || s[i] == '['){
+                st.push(s[i]);
+            }
+            //closing
+            else{
+            if(st.empty()){
                 return false;
             }
-            if((st.top()=='('&&ch ==')')||(st.top()=='{'&&ch=='}')||(st.top()=='['&&ch==']')){
+            if(s[i]==')' and st.top() =='(' ){
                 st.pop();
             }
-            else{
-                return false;
+            else if(s[i]=='}' and st.top()=='{'){
+                st.pop();
             }
-         }   
+            else if(s[i]== ']' and st.top()=='['){
+                st.pop();
             }
-            if(st.size()!=0){
-                return false;
+        else{
+            return false;
+        }
             }
-            return true;
-
+        }
+        return st.empty();
     }
 };
