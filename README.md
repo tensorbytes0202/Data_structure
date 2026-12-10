@@ -121,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/tensorbytes0202/Data_structure/tree/master/0567-permutation-in-string) |
 | [0771-jewels-and-stones](https://github.com/tensorbytes0202/Data_structure/tree/master/0771-jewels-and-stones) |
 | [0904-fruit-into-baskets](https://github.com/tensorbytes0202/Data_structure/tree/master/0904-fruit-into-baskets) |
+| [1189-maximum-number-of-balloons](https://github.com/tensorbytes0202/Data_structure/tree/master/1189-maximum-number-of-balloons) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -152,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/tensorbytes0202/Data_structure/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/tensorbytes0202/Data_structure/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/tensorbytes0202/Data_structure/tree/master/0387-first-unique-character-in-a-string) |
+| [1189-maximum-number-of-balloons](https://github.com/tensorbytes0202/Data_structure/tree/master/1189-maximum-number-of-balloons) |
 ## String
 |  |
 | ------- |
@@ -175,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/tensorbytes0202/Data_structure/tree/master/0567-permutation-in-string) |
 | [0771-jewels-and-stones](https://github.com/tensorbytes0202/Data_structure/tree/master/0771-jewels-and-stones) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/tensorbytes0202/Data_structure/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1189-maximum-number-of-balloons](https://github.com/tensorbytes0202/Data_structure/tree/master/1189-maximum-number-of-balloons) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/tensorbytes0202/Data_structure/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/tensorbytes0202/Data_structure/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 ## Queue
